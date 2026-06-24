@@ -1,4 +1,4 @@
-# Trade Conection
+# Trade Connection
 
 A small starter project for testing the PR workflow.
 
